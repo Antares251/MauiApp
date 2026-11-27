@@ -8585,7 +8585,7 @@
       ]
     },
     "Microsoft.NET.ILLink.Tasks/10.0.15": {
-      "sha512": "+XpSq/MPoKhudyBAW8eTUQRRpJDTX7Hg7PlMJCzRO8GIf7UclXqYhzaWYoyIfhjaL53i+ONtq8AwO6FxPowsww==",
+      "sha512": "l8dQQBb26k68WnPrdGOosrzFkCnZZYphmVVkv/bJju2Pv2OYakCDAHr+lSDmMlI51PmxmBdmJ/ss164dNCUwzA==",
       "type": "package",
       "path": "microsoft.net.illink.tasks/10.0.15",
       "hasTools": true,
@@ -11004,26 +11004,26 @@
     ]
   },
   "packageFolders": {
-    "/home/jmota/.nuget/packages/": {}
+    "/home/antares/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/jmota/app/maui/MauiApp/MauiApp.csproj",
+      "projectUniqueName": "/home/antares/Documentos/Topicos/maui/MauiApp.csproj",
       "projectName": "MauiApp",
-      "projectPath": "/home/jmota/app/maui/MauiApp/MauiApp.csproj",
-      "packagesPath": "/home/jmota/.nuget/packages/",
-      "outputPath": "/home/jmota/app/maui/MauiApp/obj/",
+      "projectPath": "/home/antares/Documentos/Topicos/maui/MauiApp.csproj",
+      "packagesPath": "/home/antares/.nuget/packages/",
+      "outputPath": "/home/antares/Documentos/Topicos/maui/obj/",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "configFilePaths": [
-        "/home/jmota/.nuget/NuGet/NuGet.Config"
+        "/home/antares/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0-android"
       ],
       "sources": {
-        "/usr/lib/dotnet/library-packs": {},
+        "/usr/lib64/dotnet/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -11085,7 +11085,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.115/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/10.0.115/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
