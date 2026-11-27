@@ -11,6 +11,13 @@
   <uses-permission android:name="android.permission.INTERNET" />
   <permission android:name="com.companyname.mauiapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature" />
   <uses-permission android:name="com.companyname.mauiapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <queries>
+    <!-- Badge: from Android 11 (package visibility) BadgeFactory can only resolve the launcher from the HOME intent when the app declares this query. -->
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.HOME" />
+    </intent>
+  </queries>
   <application android:name="crc647cfc421ca65c7b98.MainApplication" android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:debuggable="true" android:extractNativeLibs="true" android:icon="@mipmap/appicon" android:label="MauiApp" android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true">
     <activity android:name="crc647cfc421ca65c7b98.MainActivity" android:configChanges="density|orientation|smallestScreenSize|screenLayout|screenSize|uiMode" android:exported="true" android:launchMode="singleTop" android:theme="@style/Maui.SplashTheme">
       <intent-filter>

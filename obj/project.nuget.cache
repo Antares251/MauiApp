@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "Um67rLUosUg=",
+  "dgSpecHash": "jWc7wF3s4mQ=",
   "success": true,
   "projectFilePath": "/home/antares/Documentos/Topicos/maui/MauiApp.csproj",
   "expectedPackageFiles": [
+    "/home/antares/.nuget/packages/communitytoolkit.maui/16.0.0/communitytoolkit.maui.16.0.0.nupkg.sha512",
+    "/home/antares/.nuget/packages/communitytoolkit.maui.core/16.0.0/communitytoolkit.maui.core.16.0.0.nupkg.sha512",
     "/home/antares/.nuget/packages/googlegson/2.13.1.1/googlegson.2.13.1.1.nupkg.sha512",
     "/home/antares/.nuget/packages/microsoft.extensions.configuration/10.0.0/microsoft.extensions.configuration.10.0.0.nupkg.sha512",
     "/home/antares/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.0/microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",

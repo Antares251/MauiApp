@@ -1,4 +1,8 @@
+using CommunityToolkit.Maui;
 using Microsoft.Extensions.Logging;
+#if MAUI_DEVFLOW
+using Microsoft.Maui.DevFlow.Agent;
+#endif
 
 namespace MauiApp;
 
@@ -9,12 +13,14 @@ public static class MauiProgram
 		var builder = Microsoft.Maui.Hosting.MauiApp.CreateBuilder();
 		builder
 			.UseMauiApp<App>()
+			.UseMauiCommunityToolkit()
 			.ConfigureFonts(fonts =>
 			{
-				// fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
 			});
+#if MAUI_DEVFLOW
+		builder.AddMauiDevFlowAgent();
+#endif
 
-		// Inyección de dependencias
 		builder.Services.AddSingleton<ViewModels.MainViewModel>();
 		builder.Services.AddSingleton<Views.MainPage>();
 
