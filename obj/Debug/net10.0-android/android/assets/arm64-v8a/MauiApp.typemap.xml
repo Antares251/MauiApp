@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="MauiApp" mvid="05da7b7812ca4a2db59dc7684e8f9f06">
+<api type="debug" assembly-name="MauiApp" mvid="17d824fa8efe4f289a274332d5af1f94">
   <java-to-managed>
     <entry java-name="crc647cfc421ca65c7b98/MainActivity" managed-name="MauiApp.MainActivity, MauiApp" managed-type-token-id="33554440" />
     <entry java-name="crc647cfc421ca65c7b98/MainApplication" managed-name="MauiApp.MainApplication, MauiApp" managed-type-token-id="33554441" />
