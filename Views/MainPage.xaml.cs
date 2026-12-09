@@ -8,6 +8,11 @@ public partial class MainPage : ContentPage
 
 	void OnOrdenar(Object sender, EventArgs e)
 	{
+		if (string.IsNullOrEmpty(txtNombre.Text))
+		{
+			DisplayAlert("Error", "Debe ingresar su nombre", "Aceptar");
+			return;
+		}
 		string tamano = "Mediana";
 		int total=120;
 
@@ -39,7 +44,34 @@ public partial class MainPage : ContentPage
 
 		total += extras.Count *10;
 
-		lblResumen.Text=$"Orden: {tamano} con {string.Join(", ",extras)}. Total: ${total}";
+		if (pckEntrega.SelectedIndex == -1)
+		{
+			DisplayAlert("Error", "Debe seleccionar el tipo de entrega", "Aceptar");
+			return;
+		}
+		else if (pckEntrega.SelectedIndex == 1)
+		{
+			total += 50;
+		}
+		lblResumen.Text=$"Cliente: {txtNombre.Text} - Orden: {tamano} con {string.Join(", ",extras)}. Total: ${total}";
+
+
+	}
+
+	void OnLimpiar(Object sender, EventArgs e)
+	{
+		txtNombre.Text = string.Empty;
+		rdbMediana.IsChecked = true;
+		chkJamon.IsChecked = false;
+		chkPepperoni.IsChecked = false;
+		chkChamp.IsChecked = false;
+		chkQueso.IsChecked = false;
+		chkCebolla.IsChecked = false;
+		chkPimiento.IsChecked = false;
+		chkAceitunas.IsChecked = false;
+		chkTocino.IsChecked = false;
+		pckEntrega.SelectedIndex = -1;
+		lblResumen.Text="Aqui se mostrará el resumen de la orden";
 
 	}
 }

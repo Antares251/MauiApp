@@ -48,8 +48,6 @@ TemporaryDependencyNodeTargetIdentifier=net10.0-android
 /utf8output
 /deterministic+
 /langversion:14.0
-/skipanalyzers+
-/features:run-nullable-analysis=never
 /warnaserror+:NU1605,SYSLIB0011
 
 [sourceFiles]
@@ -70,6 +68,11 @@ MauiProgram.cs
 Microsoft.NETCore.App.Ref
 
 [metadataReferences]
+../../../.vscode/extensions/ms-dotnettools.csharp-11.10.7-linux-x64/.xamlTools/runtime/
+ Microsoft.Maui.Controls.HotReload.Forms.dll
+ Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll
+ Microsoft.VisualStudio.DesignTools.TapContract.dll
+ Microsoft.VisualStudio.DesignTools.XamlTapContract.dll
 <DOTNET>/packs/Microsoft.Android.Ref.36/36.1.118/ref/net10.0/
  Java.Interop.dll
  Mono.Android.dll
@@ -192,6 +195,7 @@ obj/Debug/net10.0-android/_Microsoft.Android.Resource.Designer.dll
 Microsoft.NET.ILLink.Tasks
 
 [analyzerReferences]
+../../../.vscode/extensions/ms-dotnettools.csharp-11.10.7-linux-x64/.xamlTools/MSBuild/Microsoft.VisualStudio.HotReload.MobileTapInitializer.dll
 <DOTNET>/packs/Microsoft.Android.Ref.36/36.1.118/analyzers/dotnet/cs/Microsoft.Android.Sdk.Analysis.dll
 <NETSDK>/Sdks/Microsoft.NET.Sdk/analyzers/
  Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll
